@@ -2,7 +2,7 @@
 @name         InstaGram Dark
 @namespace    https://danamw.github.io/scripts/scripts/InstaGramDark.user.css
 @updateURL    https://raw.githubusercontent.com/danamw/danamw.github.io/master/scripts/scripts/InstaGramDark.user.css
-@version      0.1.82
+@version      0.1.83
 @description  Instagram Dark
 @homepageURL  https://danamw.github.io
 @author       Dana L. Meli-Wischman
@@ -100,8 +100,8 @@ domain("help.instagram.com") {
 	}
 
 	[role="tab"],
-	[role="button"],
 	[role="listitem"],
+	[class="x1i10hfl xjbqb8w x1ejq31n x18oe1m7 x1sy0etr xstzfhl x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xt0psk2 x3ct3a4 xdj266r x14z9mp xat24cr x1lziwak xexx8yu xyri2b x18d9i69 x1c1uobl x16tdsg8 x1hl2dhg xggy1nq x1a2a7pz _a6hd"],
 	[class="x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s xe8uvvx xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x3nfvp2 x1q0g3np x87ps6o x1lku1pv x1a2a7pz x1mywscw x1y1aw1k xf159sx xwib8y2 xmzvs34"],
 	[class="x9f619 xjbqb8w x78zum5 x168nmei x13lgxp2 x5pf9jr xo71vjh x1pi30zi x1swvt13 x1l90r2v xyamay9 x1uhb9sk x1plvlek xryxfnj x1c4vz4f x2lah0s xdt5ytf xqjyukv x1qjc9v5 x1oa3qoh x1nhvcw1"],
 	[class="x9f619 xjbqb8w x78zum5 x168nmei x13lgxp2 x5pf9jr xo71vjh xc73u3c x5ib6vp xwib8y2 x1y1aw1k x1uhb9sk x1plvlek xryxfnj x1c4vz4f x2lah0s xdt5ytf xqjyukv x1qjc9v5 x1oa3qoh x1nhvcw1"],
@@ -111,6 +111,8 @@ domain("help.instagram.com") {
 			.xvbhtw8
 		):not(._aarf):not(.x10l6tqk):not(._aaki):not(._ad7z):not(
 			[alt="Photo for tag placement"]
+		):not(
+			[class="x1ej3kyw x1ey2m1c x78zum5 xdt5ytf xtijo5x x1o0tod x1qughib x10l6tqk x13vifvy x1hc1fzr x67bb7w x13dflua x19991ni xz4gly6"]
 		),
 	button:not([aria-label="Next"]):not([aria-label="Go back"]) {
 		-moz-appearance: none;
@@ -147,7 +149,6 @@ domain("help.instagram.com") {
 	}
 
 	[role="tab"]:hover,
-	[role="button"]:hover,
 	[role="listitem"]:hover,
 	[class="x1i10hfl x1qjc9v5 xjbqb8w xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s xe8uvvx xdj266r x14z9mp xat24cr x1lziwak x2lwn1j xeuugli x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1fmog5m xu25z0z x140muxe xo1y3bh x3nfvp2 x1q0g3np x87ps6o x1lku1pv x1a2a7pz x1mywscw x1y1aw1k xf159sx xwib8y2 xmzvs34"]:hover,
 	[class="x78zum5 xdt5ytf x5yr21d xqxnypn xh8yej3 x1bs97v6 x1q0q8m5 xso031l x11aubdm xnc8uc2"]
@@ -158,7 +159,9 @@ domain("help.instagram.com") {
 	._abm4:hover,
 	[role="button"]:hover:not([aria-label="Control"]):not(.x1qjc9v5):not(
 			._aazm
-		):not(.xvbhtw8):not(._aarf):not(.x10l6tqk):not(._aaki),
+		):not(.xvbhtw8):not(._aarf):not(.x10l6tqk):not(._aaki):not(
+			[class="x1ej3kyw x1ey2m1c x78zum5 xdt5ytf xtijo5x x1o0tod x1qughib x10l6tqk x13vifvy x1hc1fzr x67bb7w x13dflua x19991ni xz4gly6"]
+		),
 	[class="x1i10hfl xjqpnuy xa49m3k xqeqjp1 x2hbi6w x972fbf xcfux6l x1qhh985 xm0m39n xdl72j9 x2lah0s xe8uvvx xdj266r x11i5rnm xat24cr x1mh8g0r x2lwn1j xeuugli xexx8yu x18d9i69 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x1q0g3np x1lku1pv x1a2a7pz x6s0dn4 xjyslct x1lq5wgf xgqcy7u x30kzoy x9jhf4c x1ejq31n xd10rxx x1sy0etr x17r0tee x9f619 x1ypdohk x78zum5 x1i0vuye xwhw2v2 x10w6t97 xl56j7k x17ydfre x1f6kntn x1swvt13 x1pi30zi x2b8uid xlyipyv x87ps6o x14atkfc x1n2onr6 x1d5wrs8 x1gjpkn9 x175jnsf xsz8vos"]:hover,
 	[class=" _ab8o _ab8w  _ab94 _ab99 _ab9f _ab9m _ab9p _abcm"],
 	[class="_ab8w  _ab94 _ab97 _ab9f _ab9k _ab9p  _aba0 _aba8 _abcm"]:hover,
