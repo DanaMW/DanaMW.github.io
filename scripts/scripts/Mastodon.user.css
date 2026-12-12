@@ -2,7 +2,7 @@
 @name         Mastodon Dark
 @namespace    http://danamw.github.io/scripts/scripts/Mastodon.user.css
 @updateURL    https://raw.githubusercontent.com/danamw/danamw.github.io/master/scripts/scripts/Mastodon.user.css
-@version      0.0.16
+@version      0.0.17
 @author       Dana l. Meli-Wischman
 @description  Dark Style.
 @homepageURL  https://DanaMW.github.io
@@ -201,7 +201,6 @@
 	}
 
 	.notification__message,
-	header,
 	.stock_navbar {
 		background-color: var(--Myred3) !important;
 		background-image:
@@ -295,16 +294,24 @@
 		background-color: var(--MyB);
 	}
 
-	article {
+	article:not(.focusable) {
 		margin-top: 10px !important;
 		margin-bottom: 10px !important;
 		border: 1px solid var(--MyW) !important;
+	}
+
+	article:not(.focusable):hover {
+		border: 1px solid var(--Myred1) !important;
+		background-color: var(--Mygray2) !important;
 	}
 
 	.status__wrapper {
 		background-color: var(--Mygray1) !important;
 	}
 
+	._comp_column__root,
+	footer,
+	[aria-label="Main"],
 	.drawer,
 	.drawer__pager,
 	.drawer__inner,
@@ -313,10 +320,6 @@
 	.status__wrapper:hover,
 	[class="status status-public"]:hover {
 		background-color: var(--Mygray3) !important;
-	}
-
-	article:hover {
-		border: 1px solid var(--Myred1) !important;
 	}
 
 	.status__action-bar__button.star-icon.icon-button.active.activate
@@ -334,4 +337,37 @@
 		width: 275px !important;
 	}
     */
+
+	header {
+		background-color: var(--Myred3) !important;
+	}
+
+	.stock {
+		background-color: var(--Mygray1) !important;
+		background-image: linear-gradient(
+			to top,
+			rgba(0, 0, 0, 0.8),
+			rgba(41, 41, 41, 0.9),
+			rgba(75, 75, 75, 0.9) 100%,
+			transparent
+		) !important;
+	}
+
+	.hover-card,
+	.inline-follow-suggestions__body__scrollable__card,
+	._comp_column_header__layout {
+		background-color: var(--Myred3) !important;
+		background-image: linear-gradient(
+			to top,
+			rgba(65, 21, 21, 0.8),
+			rgba(97, 22, 22, 0.8),
+			rgba(189, 38, 38, 0.8) 100%,
+			transparent
+		) !important;
+	}
+
+	.hover-card,
+	.inline-follow-suggestions__body__scrollable__card {
+		border: 1px solid var(--MyW) !important;
+	}
 }
