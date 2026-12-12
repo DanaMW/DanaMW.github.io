@@ -2,7 +2,7 @@
 @name        Reddit Dark
 @namespace    http://danamw.github.io/scripts/scripts/RedditDark.user.css
 @updateURL    https://raw.githubusercontent.com/danamw/danamw.github.io/master/scripts/scripts/RedditDark.user.css
-@version      0.0.30
+@version      0.0.31
 @author       Dana L. Meli-Wischman
 @description  Dark Style.
 @homepageURL  https://DanaMW.github.io
@@ -74,6 +74,7 @@ domain("embedly.com") {
 		color: var(--MyW) !important;
 	}
 
+	[role="button"],
 	button[class=" button-primary button-x-small button join-btn leading-none h-lg "],
 	button {
 		-moz-appearance: none;
@@ -109,9 +110,11 @@ domain("embedly.com") {
 		box-shadow: 0 1px 4px 1px var(--MyB) !important;
 	}
 
+	/*
 	a.flex[tabindex="0"],
 	div.flex:not(.subgrid-container):hover,
 	a.flex:hover,
+	*/
 	button:hover {
 		-moz-appearance: none;
 		-webkit-appearance: none;
@@ -288,5 +291,11 @@ domain("embedly.com") {
 
 	article:hover {
 		box-shadow: 0px 0px 40px var(--Mygreen1) !important;
+	}
+
+	.left-sidebar,
+	#left-sidebar {
+		background-color: var(--Mygray3) !important;
+		border-color: var(--Myred1) !important;
 	}
 }
