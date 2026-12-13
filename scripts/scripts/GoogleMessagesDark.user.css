@@ -2,7 +2,7 @@
 @name         Google Messages Dark
 @namespace    http://danamw.github.io/scripts/scripts/GoogleMessagesDark.user.css
 @updateURL    https://raw.githubusercontent.com/danamw/danamw.github.io/master/scripts/scripts/GoogleMessagesDark.user.css
-@version      0.0.5
+@version      0.0.6
 @author       Dana L Meli-Wischman
 @description  Dark Style.
 @homepageURL  https://DanaMW.github.io
@@ -110,6 +110,7 @@ domain("messages.android.com") {
 		color: var(--MyW) !important;
 	}
 
+	.nav-item,
 	.list-item,
 	mw-fab-link > a,
 	button {
@@ -146,6 +147,7 @@ domain("messages.android.com") {
 		box-shadow: 0 1px 4px 1px var(--MyB) !important;
 	}
 
+	.nav-item:hover,
 	[class="mdc-button mat-mdc-button-base gmat-mdc-button mdc-button--raised mat-mdc-raised-button primary-button action-button mat-primary ng-star-inserted"]:hover,
 	.list-item:hover,
 	.list-item.selected,
@@ -288,14 +290,13 @@ domain("messages.android.com") {
 		) !important;
 	}
 
+	.input,
 	textarea {
 		background-color: var(--Mygray3) !important;
 		color: var(--MyW) !important;
-		border-radius: 15px !important;
-		border: 1px solid var(--Myred1) !important;
 	}
 
-	input {
+	.input-area {
 		background-color: var(--Mygray3) !important;
 		color: var(--MyW) !important;
 		border-radius: 15px !important;
