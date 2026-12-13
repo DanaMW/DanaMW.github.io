@@ -2,7 +2,7 @@
 @name         Stylus Dark
 @namespace    https://danamw.github.io/scripts/scripts/StylusDark.user.css
 @updateURL    https://raw.githubusercontent.com/danamw/danamw.github.io/master/scripts/scripts/StylusDark.user.css
-@version      0.0.68
+@version      0.0.69
 @description  Additional styling for Stylus
 @author       Dana L. Meli-Wischman
 @homepageURL  https://danamw.github.io
@@ -179,6 +179,7 @@ regexp("moz-extension://.*")
 		background-color: var(--Myback) !important;
 	}
 
+	button#apply-all-updates,
 	#apply-all-updates,
 	a#unfile-all-styles,
 	a#sync-dropbox-import,
@@ -188,11 +189,8 @@ regexp("moz-extension://.*")
 		-moz-appearance: none;
 		-webkit-appearance: none;
 		appearance: none;
-		border-top: 1px solid var(--Myred2) !important;
-		border-left: 1px solid var(--Myred2) !important;
-		border-bottom: 1px solid var(--Myred3) !important;
-		border-right: 1px solid var(--Myred3) !important;
-		color: var(--Mytext) !important;
+		border: none !important;
+		color: var(--MyW) !important;
 		background-color: var(--MyB) !important;
 		background-image:
 			radial-gradient(
@@ -229,10 +227,7 @@ regexp("moz-extension://.*")
 		-moz-appearance: none;
 		-webkit-appearance: none;
 		appearance: none;
-		border-top: 1px solid var(--Myred3) !important;
-		border-left: 1px solid var(--Myred3) !important;
-		border-bottom: 1px solid var(--Myred2) !important;
-		border-right: 1px solid var(--Myred2) !important;
+		border: none !important;
 		box-shadow: inset 0px 0px 4px 0px var(--MyB) !important;
 		background-color: var(--Myred3) !important;
 		background-image:
@@ -277,10 +272,7 @@ regexp("moz-extension://.*")
 		-moz-appearance: none;
 		-webkit-appearance: none;
 		appearance: none;
-		border-top: 1px solid var(--Mygreen2) !important;
-		border-left: 1px solid var(--Mygreen2) !important;
-		border-bottom: 1px solid var(--Mygreen3) !important;
-		border-right: 1px solid var(--Mygreen3) !important;
+		border: none !important;
 		box-shadow: inset 0px 0px 4px 0px var(--Mygreen3) !important;
 		background-color: var(--Mygreen3) !important;
 		background-image:
