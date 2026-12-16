@@ -2,7 +2,7 @@
 @name         Twitter Dark
 @namespace    https://danamw.github.io/scripts/scripts/TwitterDark.user.css
 @updateURL    https://raw.githubusercontent.com/danamw/danamw.github.io/master/scripts/scripts/TwitterDark.user.css
-@version      0.1.11
+@version      0.1.12
 @description  My Twitter Dark
 @author       Dana L. Meli-Wischman
 @homepageURL  https://danamw.github.io
@@ -74,6 +74,7 @@ domain("twimg.com") {
 		text-decoration: none !important;
 	}
 
+	section[class*="data-who-to-follow"],
 	div[data-testid="GrokDrawer"],
 	div[data-testid="GrokDrawerHeader"],
 	div[data-testid="super-upsell-UpsellCardRenderProperties"],
@@ -159,17 +160,12 @@ domain("twimg.com") {
 		filter: brightness(85%) !important;
 	}
 
-	.css-1dbjc4n.r-1loqt21.r-utggzx.r-1wqkr8a:hover,
-	.css-1dbjc4n.r-18kxxzh.r-1q142lx:hover,
-	article[role="article"]:hover,
-	article[role="article"]:hover
-		.css-1dbjc4n.r-1uaug3w.r-93ewon.r-t23y2h.r-1phboty.r-rs99b7.r-1sp51qo,
+	article:hover,
 	div[aria-modal="true"] {
 		background-image: none !important;
-		background-color: var(--MyB) !important;
+		background-color: var(--Mygray3) !important;
 	}
 
-	article[role="article"],
 	article {
 		margin-top: 5px !important;
 		margin-bottom: 5px !important;
@@ -177,9 +173,8 @@ domain("twimg.com") {
 		border: 2px solid var(--MyW) !important;
 	}
 
-	article[role="article"]:hover,
 	article:hover {
-		background-color: var(--MyB) !important;
+		background-color: var(--Mygray3) !important;
 		box-shadow: 0px 0px 30px var(--Mygreen1) !important;
 	}
 
@@ -263,7 +258,8 @@ domain("twimg.com") {
 	div[aria-label*="New Tweets are available"],
 	a[aria-label="Tweet"],
 	a[aria-label="Compose new Tweet"],
-	a[aria-label="Tweet"] {
+	a[aria-label="Tweet"],
+	button {
 		-moz-appearance: none;
 		-webkit-appearance: none;
 		appearance: none;
@@ -526,7 +522,7 @@ domain("twimg.com") {
 		) !important;
 	}
 
-	div[class*="r-xoduu5 r-1kihuf0 r-sdzlij r-1p0dtai r-hdaws3 r-s8bhmr r-u8s1d r-13qz1uu"] {
+	span[class="bg-btn-brand absolute -end-0.5 -top-0.5 size-[7px] rounded-full"] {
 		background-color: var(--Mygreen1) !important;
 	}
 
@@ -704,6 +700,7 @@ domain("twimg.com") {
 		border: none !important;
 	}
 
+	article,
 	.css-1dbjc4n.r-yfoy6g.r-1ila09b.r-rull8r.r-qklmqi.r-1j3t67a.r-9qu9m4,
 	.css-1dbjc4n.r-yfoy6g.r-1j3t67a.r-9qu9m4,
 	.css-1dbjc4n.r-150rngu.r-yfoy6g.r-1f0042m.r-xnswec.r-1d2f490.r-8fhv3p.r-h3f8nf.r-1rnoaur.r-1r851ge.r-u8s1d.r-zchlnj.r-ipm5af,
@@ -758,7 +755,6 @@ domain("twimg.com") {
 	[class="css-175oi2r r-kemksi r-1h8ys4a r-1moyyf3 r-1pp923h"],
 	div[data-testid="confirmationSheetDialog"],
 	.css-175oi2r.r-nsbfu8,
-	div[role="dialog"],
 	div[class="css-1dbjc4n r-150rngu r-kemksi r-z2wwpe r-qo02w8 r-1d2f490 r-8fhv3p r-h3f8nf r-1rnoaur r-1r851ge r-u8s1d r-zchlnj r-ipm5af"],
 	.css-1dbjc4n.r-nsbfu8,
 	.css-1dbjc4n.r-1oqcu8e,
@@ -839,8 +835,20 @@ domain("twimg.com") {
 		background-color: var(--MyX1) !important;
 	}
 
+	#icon-heart > path,
 	.r-1teesnx {
 		box-shadow: 0 0 0 2px rgb(255, 100, 100);
+	}
+
+	.relative {
+		border: none !important;
+	}
+
+	textarea {
+		background-color: var(--Mygray3) !important;
+		color: var(--MyW) !important;
+		border-radius: 15px !important;
+		border: 1px solid var(--Myred1) !important;
 	}
 
 	.tooltip {
@@ -888,9 +896,15 @@ domain("twimg.com") {
 		color: var(--MyW) !important;
 	}
 
+	[role="dialog"],
 	[role="menu"] {
 		background-color: var(--Mygray3) !important;
 		border-radius: 25px !important;
 		border: 1px solid var(--MyW) !important;
+	}
+
+	#icon-heart,
+	svg[data-icon="icon-heart-fill"] {
+		color: var(--TwitterRed) !important;
 	}
 }
