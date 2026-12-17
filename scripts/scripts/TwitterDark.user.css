@@ -2,7 +2,7 @@
 @name         Twitter Dark
 @namespace    https://danamw.github.io/scripts/scripts/TwitterDark.user.css
 @updateURL    https://raw.githubusercontent.com/danamw/danamw.github.io/master/scripts/scripts/TwitterDark.user.css
-@version      0.1.13
+@version      0.1.14
 @description  My Twitter Dark
 @author       Dana L. Meli-Wischman
 @homepageURL  https://danamw.github.io
@@ -167,8 +167,10 @@ domain("twimg.com") {
 	}
 
 	article {
+		/*
 		margin-top: 5px !important;
 		margin-bottom: 5px !important;
+		*/
 		border-radius: 25px !important;
 		border: 2px solid var(--MyW) !important;
 	}
@@ -202,6 +204,7 @@ domain("twimg.com") {
 		width: 235px !important;
 	}
 
+	[class*="x-button"],
 	[role="tab"][aria-selected="false"],
 	[class="absolute inset-0 w-full h-full select-none flex items-center justify-center cursor-pointer"],
 	[class="css-175oi2r r-sdzlij r-1phboty r-rs99b7 r-lrvibr r-15ysp7h r-4wgw6l r-3pj75a r-1loqt21 r-o7ynqc r-6416eg r-1ny4l3l"],
@@ -232,6 +235,7 @@ domain("twimg.com") {
 	a[aria-label*="Verified"],
 	a[aria-label*="Profile"],
 	a[aria-label="Business"],
+	a[aria-label="Chat"],
 	[class="css-175oi2r r-1igl3o0 r-rull8r r-qklmqi r-1777fci r-1pn2ns4"],
 	a[class*="css-175oi2r r-sdzlij r-1phboty r-rs99b7 r-lrvibr r-k200y"],
 	[class="css-901oao r-1awozwy r-6koalj r-18u37iz r-16y2uox r-37j5jr r-a023e6 r-b88u0q r-1777fci r-rjixqe r-bcqeeo r-q4m81j r-qvutc0"],
@@ -293,6 +297,7 @@ domain("twimg.com") {
 		box-shadow: 0 1px 4px 1px var(--MyB) !important;
 	}
 
+	[class*="x-button"]:hover,
 	a[role="link"]:hover,
 	a[data-testid="settings"]:hover,
 	[role="tab"][aria-selected="true"],
@@ -324,6 +329,7 @@ domain("twimg.com") {
 	a[aria-label*="Communities"]:hover,
 	a[aria-label*="Verified"]:hover,
 	a[aria-label*="Profile"]:hover,
+	a[aria-label="Chat"]:hover,
 	[class="css-175oi2r r-1awozwy r-18u37iz r-1h3ijdo r-1777fci r-1jgb5lz r-13qz1uu r-ymttw5 r-sb58tz"],
 	[class="css-175oi2r r-1igl3o0 r-rull8r r-qklmqi r-1777fci r-1pn2ns4"]:hover,
 	a[class*="css-175oi2r r-sdzlij r-1phboty r-rs99b7 r-lrvibr r-k200y"]:hover,
@@ -399,6 +405,7 @@ domain("twimg.com") {
 			-1px -1px 1px var(--Myred2) !important;
 	}
 
+	[class*="x-button"]:active,
 	[role="tab"][aria-selected="true"]:active,
 	[role="tab"][aria-selected="false"]:active,
 	[class="absolute inset-0 w-full h-full select-none flex items-center justify-center cursor-pointer"]:active,
@@ -511,8 +518,8 @@ domain("twimg.com") {
 		) !important;
 	}
 
-	[class="css-175oi2r r-kemksi r-16y2uox r-1dqxon3 r-16wqof"],
-	[class="css-175oi2r r-1wtj0ep r-1mmae3n r-3pj75a r-1ny4l3l"] {
+	[class*="profile-avatar"],
+	[class*="x-bg-modal"] {
 		background-color: var(--Myred3) !important;
 		background-image: linear-gradient(
 			to top,
@@ -523,6 +530,12 @@ domain("twimg.com") {
 		) !important;
 	}
 
+	[class*="x-bg-modal"] {
+		border: 1px solid var(--MyW) !important;
+	}
+
+	[class*="x-fg-primary"][data-tab-underline="true"],
+	span[aria-label="1"],
 	span[class="bg-btn-brand absolute -end-0.5 -top-0.5 size-[7px] rounded-full"] {
 		background-color: var(--Mygreen1) !important;
 	}
