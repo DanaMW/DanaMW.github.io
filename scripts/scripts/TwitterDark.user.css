@@ -2,7 +2,7 @@
 @name         Twitter Dark
 @namespace    https://danamw.github.io/scripts/scripts/TwitterDark.user.css
 @updateURL    https://raw.githubusercontent.com/danamw/danamw.github.io/master/scripts/scripts/TwitterDark.user.css
-@version      0.1.12
+@version      0.1.13
 @description  My Twitter Dark
 @author       Dana L. Meli-Wischman
 @homepageURL  https://danamw.github.io
@@ -259,7 +259,7 @@ domain("twimg.com") {
 	a[aria-label="Tweet"],
 	a[aria-label="Compose new Tweet"],
 	a[aria-label="Tweet"],
-	button {
+	button:not([aria-label="Play"]):not([aria-label="Pause"]) {
 		-moz-appearance: none;
 		-webkit-appearance: none;
 		appearance: none;
@@ -357,7 +357,8 @@ domain("twimg.com") {
 	div[aria-label*="New Tweets are available"]:hover,
 	a[aria-label="Tweet"]:hover,
 	a[aria-label="Compose new Tweet"]:hover,
-	a[aria-label="Tweet"]:hover {
+	a[aria-label="Tweet"]:hover,
+	button:not([aria-label="Play"]):not([aria-label="Pause"]):hover {
 		-moz-appearance: none;
 		-webkit-appearance: none;
 		appearance: none;
