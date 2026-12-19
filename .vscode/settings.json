@@ -20,5 +20,6 @@
     ],
     "spellchecker.ignoreWordsList": [
         "©2026"
-    ]
+    ],
+    "python-envs.defaultEnvManager": "ms-python.python:system"
 }

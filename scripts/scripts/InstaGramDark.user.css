@@ -2,7 +2,7 @@
 @name         InstaGram Dark
 @namespace    https://danamw.github.io/scripts/scripts/InstaGramDark.user.css
 @updateURL    https://raw.githubusercontent.com/danamw/danamw.github.io/master/scripts/scripts/InstaGramDark.user.css
-@version      0.1.83
+@version      0.1.84
 @description  Instagram Dark
 @homepageURL  https://danamw.github.io
 @author       Dana L. Meli-Wischman
@@ -533,5 +533,9 @@ domain("help.instagram.com") {
 		border: 2px var(--Myred1) solid !important;
 		background-color: var(--Myred3) !important;
 		color: var(--MyW) !important;
+	}
+
+	[class="x1i10hfl x1qjc9v5 xjqpnuy xc5r6h4 xqeqjp1 x1phubyo x13fuv20 x18b5jzi x1q0q8m5 x1t7ytsu x972fbf x10w94by x1qhh985 x14e42zd x9f619 x1ypdohk xdl72j9 x2lah0s x3ct3a4 x14z9mp x1lziwak x2lwn1j xeuugli x1n2onr6 x16tdsg8 x1hl2dhg xggy1nq x1ja2u2z x1t137rt x3nfvp2 x87ps6o x1lku1pv x1a2a7pz xnz67gz x6nl9eh x1a5l9x9 x7vuprf x1mg3h75 xdt5ytf x1e56ztr x1xmf6yo xsag5q8 xv54qhq xf7dkkf xz9dl7a xh8yej3"] {
+		background-color: var(--MyX3) !important;
 	}
 }
