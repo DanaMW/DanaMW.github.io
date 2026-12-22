@@ -2,7 +2,7 @@
 @name         Twitter Dark
 @namespace    https://danamw.github.io/scripts/scripts/TwitterDark.user.css
 @updateURL    https://raw.githubusercontent.com/danamw/danamw.github.io/master/scripts/scripts/TwitterDark.user.css
-@version      0.1.14
+@version      0.1.15
 @description  My Twitter Dark
 @author       Dana L. Meli-Wischman
 @homepageURL  https://danamw.github.io
@@ -160,18 +160,15 @@ domain("twimg.com") {
 		filter: brightness(85%) !important;
 	}
 
-	article:hover,
-	div[aria-modal="true"] {
+	article {
 		background-image: none !important;
-		background-color: var(--Mygray3) !important;
 	}
 
 	article {
-		/*
-		margin-top: 5px !important;
-		margin-bottom: 5px !important;
-		*/
+		margin-top: 10px !important;
+		margin-bottom: 10px !important;
 		border-radius: 25px !important;
+		background-color: var(--Mygray2) !important;
 		border: 2px solid var(--MyW) !important;
 	}
 
@@ -714,7 +711,6 @@ domain("twimg.com") {
 		border: none !important;
 	}
 
-	article,
 	.css-1dbjc4n.r-yfoy6g.r-1ila09b.r-rull8r.r-qklmqi.r-1j3t67a.r-9qu9m4,
 	.css-1dbjc4n.r-yfoy6g.r-1j3t67a.r-9qu9m4,
 	.css-1dbjc4n.r-150rngu.r-yfoy6g.r-1f0042m.r-xnswec.r-1d2f490.r-8fhv3p.r-h3f8nf.r-1rnoaur.r-1r851ge.r-u8s1d.r-zchlnj.r-ipm5af,
@@ -732,7 +728,6 @@ domain("twimg.com") {
 	.css-1dbjc4n.r-18bvks7.r-1ljd8xs.r-13l2t4g.r-1phboty.r-13awgt0.r-1jgb5lz.r-1mf7evn.r-1ye8kvj.r-1udh08x.r-13qz1uu,
 	.css-1dbjc4n.r-1loqt21.r-utggzx.r-1wqkr8a,
 	.css-1dbjc4n.r-18kxxzh.r-1q142lx,
-	article[role="article"],
 	div[aria-modal="true"] {
 		background-color: var(--Mygray1) !important;
 		background-image: linear-gradient(
